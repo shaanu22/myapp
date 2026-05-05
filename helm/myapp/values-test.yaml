@@ -1,0 +1,14 @@
+replicaCount: 1
+environment: test
+version: "1.0.0"
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 64Mi
+  limits:
+    cpu: 200m
+    memory: 128Mi
+
+autoscaling:
+  enabled: false
